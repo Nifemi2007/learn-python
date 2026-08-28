@@ -1,0 +1,6 @@
+John, 85, 72, 90
+Mary, 67, 81, 75
+David, 90, 88, 95
+James, abc, 70, 80
+Sarah, 78, 65
+Peter, 92, 84, 89

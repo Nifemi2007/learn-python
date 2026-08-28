@@ -1,0 +1,6 @@
+HEY
+Traceback (most recent call last):
+  File "/home/l2e/Learn2earn Workspace/Python workspace/lessons/output_redirection.py", line 2, in <module>
+    print(var)
+          ^^^
+NameError: name 'var' is not defined. Did you mean: 'vars'?

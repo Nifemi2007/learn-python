@@ -37,3 +37,19 @@ for name, score in record.items():
 #         print(index)
 
 # asyncio.run(main())
+
+new_numbers = [4,2,4,2,5,6,4,2,7,5,6,4,1,13,4,3,5]
+
+maximum = new_numbers[0]
+minimum = new_numbers[0]
+for value in new_numbers:
+    if value > maximum: 
+        maximum = value
+
+    if value < minimum:
+        minimum = value
+
+print(maximum)
+print(minimum)
+
+
